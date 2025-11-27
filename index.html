@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Guess Number Game</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+    />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="game-container text-center">
+      <div class="card glass-card p-4 shadow-lg">
+        <img
+          src="Assests/guess.jpeg"
+          alt="Guess Game"
+          class="game-img mb-3 rounded"
+        />
+        <h2 class="fw-bold text-light mb-3">Guess The Number!</h2>
+        <p class="text-light mb-4">
+          I’m thinking of a number between <strong>1</strong> and
+          <strong>100</strong>. Can you guess it?
+        </p>
+
+        <input
+          id="guessnum"
+          type="number"
+          class="form-control form-control-lg text-center mb-3"
+          placeholder="Enter your guess..."
+        />
+
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <button class="btn btn-primary btn-lg glow-btn" onclick="guess()">
+            Check
+          </button>
+          <button class="btn btn-success btn-lg glow-btn" onclick="reset()">
+            Restart
+          </button>
+        </div>
+
+        <h4 id="result" class="mt-4 result-text"></h4>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

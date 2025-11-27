@@ -1,0 +1,99 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  height: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+
+.game-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1f1c2c, #928dab);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  max-width: 450px;
+  width: 100%;
+  transition: all 0.3s ease-in-out;
+}
+
+.glass-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.2);
+}
+
+.game-img {
+  width: 100%;
+  height: auto;
+  border-radius: 15px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+
+input.form-control {
+  border: 2px solid #00bcd4;
+  border-radius: 12px;
+  font-size: 18px;
+  background-color: rgba(255, 255, 255, 0.15);
+  color: #fff;
+}
+
+input.form-control::placeholder {
+  color: #d6d6d6;
+}
+
+
+.glow-btn {
+  border-radius: 12px;
+  padding: 10px 25px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.glow-btn.btn-primary {
+  background: linear-gradient(45deg, #007bff, #00d4ff);
+  border: none;
+}
+
+.glow-btn.btn-success {
+  background: linear-gradient(45deg, #00c851, #33b5e5);
+  border: none;
+}
+
+.glow-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0 20px rgba(255,255,255,0.3);
+}
+
+
+.result-text {
+  color: #fff;
+  font-weight: 600;
+  min-height: 30px;
+}
+
+
+@media (max-width: 576px) {
+  h2 {
+    font-size: 1.4rem;
+  }
+  .glass-card {
+    padding: 2rem 1rem;
+  }
+  input.form-control {
+    font-size: 16px;
+  }
+}
